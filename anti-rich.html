@@ -176,6 +176,17 @@
   display: block;
   margin-bottom: 30px;
 }
+        /* Full-screen ending section (matches the hero title screen) */
+.ending {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 180px 40px 40px; /* Keeps it clear of the right-side pigeon lane */
+  position: relative;
+}
       </style>
   </head> 
   <body> 
@@ -297,7 +308,7 @@
 
       <h2>Pigeon Complaints According to Levels of Gentrification</h2> 
        <p>TEXT</p>
-      <img src="pigeon high and low.png" alt="Bar Chart" width="100%">
+      <img src="pigeon per gentrify.png" alt="Bar Chart" width="100%">
 
       <h2>Pigeon Complaints and Income Levels</h2> 
        <p>TEXT</p>
@@ -307,9 +318,8 @@
        <p>TEXT</p>
       <img src="pigeon per income change.png" alt="Scatterplot" width="100%">
 
-      <h2>MCDA Weighted Overlay</h2> 
+      <h2>MCDA Weighted Overlay: 311 Pigeon Complaints & Lower Median Household Income</h2> 
        <p>TEXT</p>
-      <p>311 Pigeon Complaints & Lower Median Household Income</p>
       <img src="download.png" alt="Map" width="100%">
 
       <h2>Pigeon Complaints: A Sharp Increase</h2> 
@@ -318,5 +328,10 @@
 
      
     </div>
+    <!-- Full-screen Ending Page -->
+<div class="ending">
+  <h1>So, are the pigeons class justice warriors?</h1>
+  <p>Not really, they seem pretty indifferent to material wealth. Maybe that was the lesson after all.</p>
+</div>
   </body> 
 </html>
